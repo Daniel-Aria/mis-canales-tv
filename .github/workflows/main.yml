@@ -13,10 +13,10 @@ jobs:
       - name: Descargar codigo del repo
         uses: actions/checkout@v3
 
-      - name: Instalar Python
-        uses: actions/setup-python@v4
-        with:
-          python-version: '3.9'
+     - name: Instalar Python
+  uses: actions/setup-python@v5
+  with:
+    python-version: '3.12'
 
       - name: Instalar libreria de internet
         run: pip install requests
